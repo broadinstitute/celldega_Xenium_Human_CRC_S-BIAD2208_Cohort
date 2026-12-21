@@ -1,0 +1,78 @@
+{
+    "technology": "Xenium",
+    "segmentation_approach": [
+        "default"
+    ],
+    "max_pyramid_zoom": 14,
+    "tile_size": 250,
+    "image_info": [
+        {
+            "name": "dapi",
+            "button_name": "DAPI",
+            "color": [
+                0,
+                0,
+                255
+            ]
+        },
+        {
+            "name": "bound",
+            "button_name": "BOUND",
+            "color": [
+                0,
+                255,
+                0
+            ]
+        },
+        {
+            "name": "rna",
+            "button_name": "RNA",
+            "color": [
+                255,
+                0,
+                0
+            ]
+        },
+        {
+            "name": "prot",
+            "button_name": "PROT",
+            "color": [
+                255,
+                255,
+                255
+            ]
+        }
+    ],
+    "image_format": ".webp",
+    "use_int_index": true,
+    "use_row_groups": false,
+    "image_scaling": {
+        "source_image": "morphology_focus_0000.ome.tif",
+        "channels": {
+            "dapi": {
+                "method": "percentile_99.9",
+                "lut_max": 6925.0,
+                "display_max_factor": 5.0,
+                "display_max": 34625.0
+            },
+            "bound": {
+                "method": "percentile_99.9",
+                "lut_max": 6681.0,
+                "display_max_factor": 5.0,
+                "display_max": 33405.0
+            },
+            "rna": {
+                "method": "percentile_99.9",
+                "lut_max": 6193.0,
+                "display_max_factor": 5.0,
+                "display_max": 30965.0
+            },
+            "prot": {
+                "method": "percentile_99.9",
+                "lut_max": 1906.0,
+                "display_max_factor": 5.0,
+                "display_max": 9530.0
+            }
+        }
+    }
+}
