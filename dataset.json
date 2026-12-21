@@ -1,0 +1,298 @@
+{
+  "name": "Xenium human colorectal cancer cohort (BioImage Archive S-BIAD2208): Celldega DegaFiles",
+  "description": "Celldega DegaFiles (one file per tile) for 14 Xenium sections of human colorectal cancer from 6 patients (tumor center, invasive margin, adjacent normal), Xenium Human Immuno-Oncology panel (380 genes), multimodal cell segmentation, 4 image channels. Converted copy of part of BioImage Archive S-BIAD2208 (doi:10.6019/S-BIAD2208).",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": {
+    "title": "Single-cell integration and multi-modal profiling reveals phenotypes and spatial organization of neutrophils in colorectal cancer",
+    "creators": [
+      {
+        "name": "Kirchmair, Alexander",
+        "affiliation": "Medical University of Innsbruck",
+        "orcid": "0000-0003-2284-7424"
+      },
+      {
+        "name": "Rieder, Dietmar",
+        "affiliation": "Medical University of Innsbruck",
+        "orcid": "0000-0003-1754-690X"
+      },
+      {
+        "name": "Trajanoski, Zlatko",
+        "affiliation": "Medical University of Innsbruck",
+        "orcid": "0000-0002-0636-7351"
+      }
+    ],
+    "publisher": "BioImage Archive",
+    "accession": "S-BIAD2208",
+    "doi": "10.6019/S-BIAD2208",
+    "url": "https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD2208",
+    "files_url": "https://ftp.ebi.ac.uk/biostudies/fire/S-BIAD/208/S-BIAD2208/Files",
+    "license": "CC-BY-4.0"
+  },
+  "described_by": [
+    {
+      "doi": "10.1016/j.ccell.2025.12.003",
+      "title": "Single-cell integration and multi-modal profiling reveals phenotypes and spatial organization of neutrophils in colorectal cancer",
+      "journal": "Cancer Cell",
+      "year": 2026
+    },
+    {
+      "doi": "10.1101/2024.08.26.609563",
+      "title": "Single-cell integration and multi-modal profiling reveals phenotypes and spatial organization of neutrophils in colorectal cancer",
+      "journal": "bioRxiv",
+      "year": 2024,
+      "preprint": true
+    }
+  ],
+  "cell_type_labels": {
+    "url": "https://ftp.ebi.ac.uk/biostudies/fire/S-BIAD/208/S-BIAD2208/Files/xenium/processed/xenium_explorer_annotations.csv",
+    "note": "The authors' 13 cell types per Xenium cell_id (cells removed in their QC are absent). Not in this repository. Covers the 11 sections with in_authors_analysis = yes."
+  },
+  "modified": true,
+  "converted_with": {
+    "tool": "celldega",
+    "version": "0.30.0",
+    "function": "celldega.pre.main",
+    "options": {
+      "tile_size": 250,
+      "image_tile_layer": "all",
+      "use_row_groups": false
+    }
+  },
+  "technology": "Xenium",
+  "segmentation": "cells (Xenium multimodal cell segmentation, Xenium Multi-Tissue Stain)",
+  "image_channels": [
+    "DAPI",
+    "boundary stain",
+    "interior RNA stain",
+    "interior protein stain"
+  ],
+  "panel": "Xenium Human Immuno-Oncology Profiling panel (380 genes)",
+  "organism": "Homo sapiens",
+  "tissue": "colorectal cancer: tumor center, invasive margin, adjacent normal tissue",
+  "n_sections": 14,
+  "n_patients": 6,
+  "groups": {
+    "region": {
+      "tumor center": [
+        "run2_crc_d_c",
+        "run2_crc_e_c",
+        "run2_crc_f_c",
+        "run2_crc_g_c",
+        "run2_crc_h_c",
+        "run2_crc_i_c"
+      ],
+      "invasive margin": [
+        "run2_crc_d_m",
+        "run2_crc_e_m",
+        "run2_crc_f_m"
+      ],
+      "adjacent normal": [
+        "run2_crc_d_n",
+        "run2_crc_e_n",
+        "run2_crc_f_n",
+        "run2_crc_g_n",
+        "run2_crc_h_n"
+      ]
+    }
+  },
+  "base_url_template": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/{dataset}",
+  "sections": [
+    {
+      "section": "run2_crc_d_c",
+      "patient": "P_d",
+      "region": "tumor center",
+      "slide": "3",
+      "xenium_region_name": "6035_core",
+      "cells": 68766,
+      "in_authors_analysis": "no",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 19849,
+      "degafiles_bytes": 206656295,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_d_c",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_d_c"
+    },
+    {
+      "section": "run2_crc_d_m",
+      "patient": "P_d",
+      "region": "invasive margin",
+      "slide": "3",
+      "xenium_region_name": "6035_IF",
+      "cells": 57161,
+      "in_authors_analysis": "no",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 19113,
+      "degafiles_bytes": 172284797,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_d_m",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_d_m"
+    },
+    {
+      "section": "run2_crc_d_n",
+      "patient": "P_d",
+      "region": "adjacent normal",
+      "slide": "3",
+      "xenium_region_name": "6035_norm",
+      "cells": 50568,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 24049,
+      "degafiles_bytes": 148753789,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_d_n",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_d_n"
+    },
+    {
+      "section": "run2_crc_e_c",
+      "patient": "P_e",
+      "region": "tumor center",
+      "slide": "3",
+      "xenium_region_name": "3039_core",
+      "cells": 71947,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 23986,
+      "degafiles_bytes": 268176954,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_e_c",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_e_c"
+    },
+    {
+      "section": "run2_crc_e_m",
+      "patient": "P_e",
+      "region": "invasive margin",
+      "slide": "3",
+      "xenium_region_name": "3039_IF",
+      "cells": 118594,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 25809,
+      "degafiles_bytes": 325617192,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_e_m",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_e_m"
+    },
+    {
+      "section": "run2_crc_e_n",
+      "patient": "P_e",
+      "region": "adjacent normal",
+      "slide": "3",
+      "xenium_region_name": "3039_norm",
+      "cells": 107533,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 25500,
+      "degafiles_bytes": 324872854,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_e_n",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_e_n"
+    },
+    {
+      "section": "run2_crc_f_c",
+      "patient": "P_f",
+      "region": "tumor center",
+      "slide": "3",
+      "xenium_region_name": "7230_core",
+      "cells": 130845,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 24764,
+      "degafiles_bytes": 542379618,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_f_c",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_f_c"
+    },
+    {
+      "section": "run2_crc_f_m",
+      "patient": "P_f",
+      "region": "invasive margin",
+      "slide": "4",
+      "xenium_region_name": "7230_IF",
+      "cells": 97249,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 27194,
+      "degafiles_bytes": 413824539,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_f_m",
+      "source_path": "xenium/crca_xenium_slide4/run2_crc_f_m"
+    },
+    {
+      "section": "run2_crc_f_n",
+      "patient": "P_f",
+      "region": "adjacent normal",
+      "slide": "3",
+      "xenium_region_name": "7230_norm",
+      "cells": 42984,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 18973,
+      "degafiles_bytes": 160580584,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_f_n",
+      "source_path": "xenium/crca_xenium_slide3/run2_crc_f_n"
+    },
+    {
+      "section": "run2_crc_g_c",
+      "patient": "P_g",
+      "region": "tumor center",
+      "slide": "4",
+      "xenium_region_name": "7455_core",
+      "cells": 9841,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 5224,
+      "degafiles_bytes": 39199459,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_g_c",
+      "source_path": "xenium/crca_xenium_slide4/run2_crc_g_c"
+    },
+    {
+      "section": "run2_crc_g_n",
+      "patient": "P_g",
+      "region": "adjacent normal",
+      "slide": "4",
+      "xenium_region_name": "7455_norm",
+      "cells": 69462,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 24201,
+      "degafiles_bytes": 208506471,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_g_n",
+      "source_path": "xenium/crca_xenium_slide4/run2_crc_g_n"
+    },
+    {
+      "section": "run2_crc_h_c",
+      "patient": "P_h",
+      "region": "tumor center",
+      "slide": "4",
+      "xenium_region_name": "7877_core",
+      "cells": 97521,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 26364,
+      "degafiles_bytes": 423304839,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_h_c",
+      "source_path": "xenium/crca_xenium_slide4/run2_crc_h_c"
+    },
+    {
+      "section": "run2_crc_h_n",
+      "patient": "P_h",
+      "region": "adjacent normal",
+      "slide": "4",
+      "xenium_region_name": "7877_norm",
+      "cells": 98165,
+      "in_authors_analysis": "no",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 30444,
+      "degafiles_bytes": 322987698,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_h_n",
+      "source_path": "xenium/crca_xenium_slide4/run2_crc_h_n"
+    },
+    {
+      "section": "run2_crc_i_c",
+      "patient": "P_i",
+      "region": "tumor center",
+      "slide": "4",
+      "xenium_region_name": "8027_core",
+      "cells": 150546,
+      "in_authors_analysis": "yes",
+      "xenium_onboard_analysis": "xenium-3.1.0.4",
+      "degafiles_files": 29872,
+      "degafiles_bytes": 478008490,
+      "degafiles_url": "https://raw.githubusercontent.com/broadinstitute/celldega_Xenium_Human_CRC_S-BIAD2208_Cohort/main/run2_crc_i_c",
+      "source_path": "xenium/crca_xenium_slide4/run2_crc_i_c"
+    }
+  ]
+}
